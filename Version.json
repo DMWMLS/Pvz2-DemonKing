@@ -33,8 +33,9 @@
         "fileName": "Pvz2DemonKing.apk",
         "url": "https://gh-proxy.com/https://github.com/DMWMLS/PVZ2DemonKing/releases/download/v0.0.2_apk/Pvz2DemonKing.apk",
         "version": "0.0.2"
-      },
-      {
+      }
+    },
+    {
       "version": "0.0.3",
       "displayVersion": "0.0.3",
       "channel": "stable",
@@ -49,7 +50,7 @@
       "android": {
         "fileName": "Pvz2DemonKing.apk",
         "url": "https://gh-proxy.com/https://github.com/DMWMLS/PVZ2DemonKing/releases/download/v0.0.3_apk/Pvz2DemonKing.apk",
-        "version": "0.0.2"
+        "version": "0.0.3"
       }
     }
   ]

@@ -1,3 +1,21 @@
 {
-    "version":"0.1.3"
+  "appId": "pvz2dk",
+  "latest": "0.0.1",
+  "minSupported": "0.0.1",
+  "force": false,
+  "versions": [
+    {
+      "version": "0.0.1",
+      "displayVersion": "0.01",
+      "channel": "stable",
+      "releaseDate": "2026-12-29",
+      "releaseNotes": "Unity 版首个测试版本。",
+      "windows": {
+        "fileName": "PVZ2DemonKing-0.0.1.zip",
+        "url": "https://github.com/DMWMLS/PVZ2DemonKing/releases/download/v0.0.1/0.0.1.zip",
+        "size": 0,
+        "sha256": ""
+      }
+    }
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "appId": "pvz2dk",
-  "latest": "0.0.1",
+  "latest": "0.0.2",
   "minSupported": "0.0.1",
   "force": false,
   "versions": [
@@ -13,6 +13,19 @@
       "windows": {
         "fileName": "0.0.1.zip",
         "url": "https://github.com/DMWMLS/PVZ2DemonKing/releases/download/v0.0.1/0.0.1.zip",
+        "size": 319584512,
+        "sha256": "2cbc086d5b5d813123565d65ceff2e47f6057a7106f89fba55563739c8377a06"
+      }
+    },
+    {
+      "version": "0.0.2",
+      "displayVersion": "0.0.2",
+      "channel": "stable",
+      "releaseDate": "2026-12-29",
+      "releaseNotes": "测试版本",
+      "windows": {
+        "fileName": "0.0.2.zip",
+        "url": "https://github.com/DMWMLS/PVZ2DemonKing/releases/download/v0.0.2/0.0.2.zip",
         "size": 319584512,
         "sha256": "2cbc086d5b5d813123565d65ceff2e47f6057a7106f89fba55563739c8377a06"
       }

@@ -1,6 +1,6 @@
 {
   "appId": "pvz2dk",
-  "latest": "0.0.2",
+  "latest": "0.0.3",
   "minSupported": "0.0.1",
   "force": false,
   "versions": [
@@ -12,7 +12,7 @@
       "releaseNotes": "Unity 版首个测试版本。",
       "windows": {
         "fileName": "0.0.1.zip",
-        "url": "https://github.com/DMWMLS/PVZ2DemonKing/releases/download/v0.0.1/0.0.1.zip",
+        "url": "https://gh-proxy.com/https://github.com/DMWMLS/PVZ2DemonKing/releases/download/v0.0.1/0.0.1.zip",
         "size": 319584512,
         "sha256": "2cbc086d5b5d813123565d65ceff2e47f6057a7106f89fba55563739c8377a06"
       }
@@ -25,13 +25,30 @@
       "releaseNotes": "测试版本",
       "windows": {
         "fileName": "0.0.2.zip",
-        "url": "https://github.com/DMWMLS/PVZ2DemonKing/releases/download/v0.0.2/0.0.2.zip",
+        "url": "https://gh-proxy.com/https://github.com/DMWMLS/PVZ2DemonKing/releases/download/v0.0.2/0.0.2.zip",
         "size": 320091303,
         "sha256": "eb19d7e45c7f82f9bc28a971df0202e78694440a93be32bd9456b4426ea20542"
       },
       "android": {
         "fileName": "Pvz2DemonKing.apk",
-        "url": "https://github.com/DMWMLS/PVZ2DemonKing/releases/download/v0.0.2_apk/Pvz2DemonKing.apk",
+        "url": "https://gh-proxy.com/https://github.com/DMWMLS/PVZ2DemonKing/releases/download/v0.0.2_apk/Pvz2DemonKing.apk",
+        "version": "0.0.2"
+      },
+    {
+      "version": "0.0.3",
+      "displayVersion": "0.0.3",
+      "channel": "stable",
+      "releaseDate": "2026-12-29",
+      "releaseNotes": "测试版本",
+      "windows": {
+        "fileName": "0.0.3.zip",
+        "url": "https://gh-proxy.com/https://github.com/DMWMLS/PVZ2DemonKing/releases/download/v0.0.3/0.0.3.zip",
+        "size": 320091303,
+        "sha256": "eb19d7e45c7f82f9bc28a971df0202e78694440a93be32bd9456b4426ea20542"
+      },
+      "android": {
+        "fileName": "Pvz2DemonKing.apk",
+        "url": "https://gh-proxy.com/https://github.com/DMWMLS/PVZ2DemonKing/releases/download/v0.0.3_apk/Pvz2DemonKing.apk",
         "version": "0.0.2"
       }
     }

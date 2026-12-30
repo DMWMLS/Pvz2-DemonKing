@@ -12,9 +12,9 @@
       "releaseNotes": "",
       "windows": {
         "fileName": "dmwMLSGamelauncher_V0.0.12",
-        "url": "https://xsadwsd.kdns.fr/https://github.com/DMWMLS/Pvz2DkLauncher/releases/download/dmwMLSGamelauncher_v0.0.12_Setop/dmwMLSGamelauncher_v0.0.12_Setop.exe",
-        "size": 319584512,
-        "sha256": "2cbc086d5b5d813123565d65ceff2e47f6057a7106f89fba55563739c8377a06"
+        "url": "https://xsadwsd.kdns.fr/https://github.com/DMWMLS/Pvz2DkLauncher/releases/download/dmwMLSGamelauncher_v0.0.12_Setup/dmwMLSGamelauncher_v0.0.12_Setup.exe",
+        "size": 107911280,
+        "sha256": "98479331f20e9f21b24139c6be3915778837d312d5286c79aa37c6ed779d5179"
       },
       "android": {
         "fileName": "dmwMLSGamelauncher_V0.0.12",
